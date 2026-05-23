@@ -18,17 +18,29 @@ func main() {
 		Background(lipgloss.Color("#FF0000")).
 		Foreground(lipgloss.Color("#FFFFFF")).
 		Bold(true).
-		Render(" A ")
+		Width(3).
+		Height(5).
+		Align(lipgloss.Center).
+		AlignVertical(lipgloss.Center).
+		Render("A")
 	boxB := lipgloss.NewStyle().
 		Background(lipgloss.Color("#00FF00")).
 		Foreground(lipgloss.Color("#000000")).
 		Bold(true).
-		Render(" B ")
+		Width(3).
+		Height(3).
+		Align(lipgloss.Center).
+		AlignVertical(lipgloss.Center).
+		Render("B")
 	boxC := lipgloss.NewStyle().
 		Background(lipgloss.Color("#0000FF")).
 		Foreground(lipgloss.Color("#FFFFFF")).
 		Bold(true).
-		Render(" C ")
+		Width(3).
+		Height(5).
+		Align(lipgloss.Center).
+		AlignVertical(lipgloss.Center).
+		Render("C")
 
 	type example struct {
 		name  flex.Align
@@ -49,7 +61,7 @@ func main() {
 	for _, jc := range examples {
 		c := flex.New(flex.Column).
 			JustifyContent(jc.name).
-			Height(20).
+			Height(31).
 			Gap(1).
 			Join(boxA, boxB, boxC)
 		items = append(items, container(c))
