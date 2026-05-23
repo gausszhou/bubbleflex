@@ -3,13 +3,13 @@
 Terminal flexbox layout library built on [Lip Gloss](https://github.com/charmbracelet/lipgloss) v2.
 
 ```bash
-go get github.com/gausszhou/bubbleflex/flex
+go get github.com/gausszhou/bubbleflex
 ```
 
 ## Quick start
 
 ```go
-import "github.com/gausszhou/bubbleflex/flex"
+import "github.com/gausszhou/bubbleflex"
 ```
 
 ### Row layout

@@ -4,7 +4,7 @@ import (
 	"fmt"
 
 	"charm.land/lipgloss/v2"
-	"github.com/gausszhou/bubbleflex/flex"
+	"github.com/gausszhou/bubbleflex"
 )
 
 func main() {
